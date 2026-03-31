@@ -3,142 +3,164 @@
 <head>                  
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ravenspun</title>
+    <title>Ravenspun | Premium Clothing</title>
+    <!-- Google Fonts for Modern Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="raven-styles.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    </head>
+</head>
 <body>
-    <div class="grid-container">
-        <div class="header">
-            <div class="logo">
-                <img src="/images/Layer 11.png" alt="Ravenspun Logo">
-            </div>
-            <div class="nav-bar">
-                
-                <ul>
-                    <li><a href="formatting.html">Home</a></li>
-                    <li><a href="formatting.html">Products</a></li>
-                    <li><a href="formatting.html">New order</a></li>
-                    <li><a href="formatting.html">About us</a></li>
-                
-                    
-                </ul>
-            </div>
-
+    <div class="header">
+        <div class="logo">
+            <img src="images/Layer 11.png" alt="Ravenspun Logo" onerror="this.src='https://via.placeholder.com/180x60?text=RAVENSPUN'">
         </div>
-        <div class="sidebar"></div>
-        <div class="content">
-           <div class="subhead-wrapper">
-                <div class="text-area">
-                    <p class="head">Explore our premium clothing collection and place your orders easily.</p>
-                    <p class="subhead">Explore our premium clothing collection and place your orders easily.</p>
-                    <button class="explore" value="Explore">Explore</button>
-                </div>
-                <img src="/images/Black and White Minimalist T-Shirt Mockup Facebook Post.png">
+        <button class="mobile-menu-btn" aria-label="Toggle Menu">
+            <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+        </button>
+        <div class="nav-bar">
+            <ul>
+                <li><a href="formatting.html">Home</a></li>
+                <li><a href="formatting.html">Products</a></li>
+                <li><a href="formatting.html">New order</a></li>
+                <li><a href="formatting.html">About us</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="content">
+        <div class="subhead-wrapper">
+            <div class="text-area">
+                <h1 class="head">Premium clothing for the modern individual.</h1>
+                <p class="subhead">Explore our exclusive collections and elevate your style with ease.</p>
+                <button class="explore">Explore Collection</button>
             </div>
-            <p class="promo-head">Offers</p>
-            <p class="promohead-text">Get up to 50% OFF on selected items.Don’t miss out — style meets savings!</p>
+            <div class="image-area">
+                <img src="images/Black and White Minimalist T-Shirt Mockup Facebook Post.png" alt="Hero Clothing Mockup" onerror="this.src='https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=1080&auto=format&fit=crop'">
+            </div>
+        </div>
+
+        <section class="section promo-section">
+            <h2 class="section-title">Exclusive Offers</h2>
+            <p class="section-subtitle">Get up to 50% OFF on selected items. Don’t miss out — style meets savings!</p>
             <div class="promo-grid">
-            
-            
-    <!-- Card 1 -->
-    <div class="promo-card red">
-        <div class="promo-text">
-            <span>50% OFF</span>
-            <h2>T shirts</h2>
-        </div>
-        <img src="https://images.unsplash.com/photo-1618453292459-53424b66bb6a?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="tshirts">
-    </div>
-
-    <!-- Card 2 -->
-    <div class="promo-card light">
-        <div class="promo-text">
-            <span>50% OFF</span>
-            <h2>Jeans</h2>
-        </div>
-        <img src="https://images.unsplash.com/photo-1604176354204-9268737828e4?q=80&w=2080&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Denim">
-    </div>
-
-    <!-- Card 3 -->
-    <div class="promo-card green">
-        <div class="promo-text">
-            <span>50% OFF</span>
-            <h2>Shorts</h2>
-            <button>SHOP NOW →</button>
-        </div>
-        <img src="https://images.unsplash.com/photo-1719473466836-ff9f5ebe0e1b?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Shorts">
-    </div></div>
-    <div class="new-arrivals">
-        <p class="Arrival-head">New Arrivals</p>
-        <p class="newarrival-text"> Discover the latest additions to our collection — fresh designs, modern fits, and bold styles made just for you.</p>
-        <div class="arrival-grid">
-            <!--Arival one-->
-            <div class="arrival-grid one">
-                <div class=arrival-text>
-                    <img src="https://images.unsplash.com/photo-1618354691321-e851c56960d1?q=80&w=1988&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
-                    <P>Black T-shirt</P>
-                    <span>$19.99</span>
+                <div class="promo-card dark">
+                    <div class="promo-text">
+                        <span>50% OFF</span>
+                        <h3>T-Shirts</h3>
+                        <button>Shop Now</button>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1618453292459-53424b66bb6a?q=80&w=1964&auto=format&fit=crop" alt="T-shirts">
+                </div>
+                <div class="promo-card light">
+                    <div class="promo-text">
+                        <span>30% OFF</span>
+                        <h3>Jeans</h3>
+                        <button>Shop Now</button>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1604176354204-9268737828e4?q=80&w=2080&auto=format&fit=crop" alt="Denim">
+                </div>
+                <div class="promo-card dark accent">
+                    <div class="promo-text">
+                        <span>40% OFF</span>
+                        <h3>Shorts</h3>
+                        <button>Shop Now</button>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1719473466836-ff9f5ebe0e1b?q=80&w=1974&auto=format&fit=crop" alt="Shorts">
                 </div>
             </div>
-            <!--Arival two-->
-            <div class="arrival-grid two">
-                <div class=arrival-text>
-                    <img src="https://images.unsplash.com/photo-1618354691321-e851c56960d1?q=80&w=1988&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
-                    <P>White T-shirt</P>
-                    <span>$19.99</span>
+        </section>
+
+        <section class="section arrivals-section">
+            <h2 class="section-title">New Arrivals</h2>
+            <p class="section-subtitle">Discover the latest additions to our collection — fresh designs, modern fits, and bold styles made just for you.</p>
+            <div class="arrival-grid">
+                <div class="arrival-card">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1618354691321-e851c56960d1?q=80&w=1988&auto=format&fit=crop" alt="Black T-shirt">
+                    </div>
+                    <div class="arrival-text">
+                        <h4>Essential Black Tee</h4>
+                        <span>$19.99</span>
+                    </div>
+                </div>
+                <div class="arrival-card">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1581655353564-df123a1eb820?q=80&w=1987&auto=format&fit=crop" alt="White T-shirt">
+                    </div>
+                    <div class="arrival-text">
+                        <h4>Classic White Tee</h4>
+                        <span>$19.99</span>
+                    </div>
                 </div>
             </div>
+        </section>
 
-        </div>
-    </div>
-    <div class="size" >
-    <p class="size-head">Size Guide</p>
-    <p class="size-text">Find your perfect fit with our comprehensive size guide. Measurements for all body types to ensure comfort and style.</p>
-    <div class="size-chart">
-        <div class="size-image">
-            <img src="/images/images.png" alt="Size Chart">
-        </div>
-        <div class="size-details">
-            <table>
-                <tr>
-                    <th>Size</th>
-                    <th>Chest (inches)</th>
-                    <th>Waist (inches)</th>
-                    <th>Length (inches)</th>
-                </tr>
-                <tr>
-                    <td>S</td>
-                    <td>34-36</td>
-                    <td>28-30</td>
-                    <td>27</td>
-                </tr>
-                <tr>
-                    <td>M</td>
-                    <td>38-40</td>
-                    <td>32-34</td>
-                    <td>28</td>
-                </tr>
-                <tr>
-                    <td>L</td>
-                    <td>42-44</td>
-                    <td>36-38</td>
-                    <td>29</td>
-                </tr>
-                <tr>
-                    <td>XL</td>
-                    <td>46-48</td>
-                    <td>40-42</td>
-                    <td>30</td>
-                </tr>
-            </table>
-    </div>
-</div>
-
-        </div>
-        <div class="footer">
-            <p>© 2026 Ravenspun. All Rights Reserved.</p>
-        </div>
+        <section class="section size-guide-section">
+            <h2 class="section-title">Size Guide</h2>
+            <p class="section-subtitle">Find your perfect fit with our comprehensive size guide. Measurements for all body types to ensure comfort and style.</p>
+            <div class="size-chart">
+                <div class="size-image">
+                    <img src="images/images.png" alt="Size Chart Reference" onerror="this.src='https://images.unsplash.com/photo-1551537482-f2075a1d41f2?q=80&w=1080&auto=format&fit=crop'">
+                </div>
+                <div class="size-details">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Size</th>
+                                <th>Chest (in)</th>
+                                <th>Waist (in)</th>
+                                <th>Length (in)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>S</td>
+                                <td>34 - 36</td>
+                                <td>28 - 30</td>
+                                <td>27</td>
+                            </tr>
+                            <tr>
+                                <td>M</td>
+                                <td>38 - 40</td>
+                                <td>32 - 34</td>
+                                <td>28</td>
+                            </tr>
+                            <tr>
+                                <td>L</td>
+                                <td>42 - 44</td>
+                                <td>36 - 38</td>
+                                <td>29</td>
+                            </tr>
+                            <tr>
+                                <td>XL</td>
+                                <td>46 - 48</td>
+                                <td>40 - 42</td>
+                                <td>30</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
     </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-    </body></html>
+    <div class="footer">
+        <p>© 2026 Ravenspun. All Rights Reserved.</p>
+    </div>
+
+    <script>
+        // Simple script for mobile menu toggling
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navBar = document.querySelector('.nav-bar');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navBar.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
